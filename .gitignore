@@ -29,6 +29,7 @@ app/*.app
 # Only the dev-facing bug evidence pack is committed; exploratory shots are excluded.
 docs/test-evidence/*
 !docs/test-evidence/17-bug-evidence-pack
+!docs/test-evidence/18-collab-negotiation-payment
 
 # QA scratch working dir (temp dumps, screenshots, apks)
 .qa-tmp/
