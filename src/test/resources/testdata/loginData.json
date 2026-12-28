@@ -1,0 +1,7 @@
+{
+  "logins": [
+    { "email": "tester03@yopmail.com", "password": "Tester@123", "outcome": "pass" },
+    { "email": "wrong@yopmail.com",    "password": "WrongPass1", "outcome": "fail" },
+    { "email": "tester03@yopmail.com", "password": "BadPass999", "outcome": "fail" }
+  ]
+}

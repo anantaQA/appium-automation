@@ -1,0 +1,34 @@
+# Maven
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Logs & reports
+*.log
+/logs/
+allure-results/
+allure-report/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# App binaries (do not commit builds)
+app/*.apk
+app/*.aab
+app/*.ipa
+app/*.app
+
+# QA evidence screenshots — keep the public repo light.
+# Only the dev-facing bug evidence pack is committed; exploratory shots are excluded.
+docs/test-evidence/*
+!docs/test-evidence/17-bug-evidence-pack
+
+# QA scratch working dir (temp dumps, screenshots, apks)
+.qa-tmp/
